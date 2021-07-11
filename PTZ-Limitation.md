@@ -4,6 +4,8 @@ Currently the PTZ control feature is under development state.
 There are some limitations when you use this
 
 - When changing zoom, a user need to adjust gain (`Kp`) of pan and tilt.
+  - *Workaround*: Users are suggested to set the slider `Max control (zoom)` to 0, and manually adjust gain `Kp`.
+    The gain for pan and tilt should be around 40dB to 60dB but heavily depend on the zoom.
   - In future, the gain would be automatically adjusted by the zoom.
     Currently, there is a problem to get current state of zoom through VISCA protocol.
 - Supported connection is VISCA-over-IP only.
