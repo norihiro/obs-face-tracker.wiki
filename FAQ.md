@@ -18,11 +18,16 @@
     - If still this setting keep changing the zoom,
       please consider to set `Ki` to `0` so that tracking will not use the integration term.
 
+I think this issue should be improved by future improvement.
+My current idea for future release is separating `Kp` for zoom from that for pan/tilt.
+
+### Face detection is not accurate when shot from side
+
 The face detection library in this plugin is trained with *frontal faces*.
 Especially if the face is shot from side, the subject is keeping moving her/his face up and down, or having microphone or a facial mask,
-the size of the detected face becomes vibrating and results zoooming in and out.
+the size of the detected face becomes vibrating and results zoooming in and out, or sometimes lost the face.
 
 I think this issue should be improved by future improvement.
 My current ideas are below but I cannot promise when to implement them.
 - adding options to choose different face-detection algorithm.
-- separating `Kp` for zoom from that for pan/tilt.
+- adding a property to adjust the threshold of face detection algorithm.
