@@ -7,15 +7,16 @@ It will be useful to combine with [obs-source-dock](https://github.com/exeldro/o
 ## How to add
 To add the source, you have two options; build with option `ENABLE_MONITOR_USER`, or use obs-websocket to add the source.
 
-### Compile with `ENABLE_MONITOR_USER` (option 1)
-Add `-DENABLE_MONITOR_USER=ON` to cmake option.
-
-### Add through obs-websocket
+### A. Add through obs-websocket
 1. Install [obs-websocket](https://github.com/obsproject/obs-websocket).
 2. Send this command
 ```
 CreateSource {"sourceName": "Face Tracker Monitor", "sourceKind": "face_tracker_monitor", "sceneName": "Scene"}
 ```
+
+### B. Compile with `ENABLE_MONITOR_USER` (option 1)
+Instead of using obs-websocket, you can enable menu item by a build option.
+Add `-DENABLE_MONITOR_USER=ON` to cmake option.
 
 ## Future plan
 
