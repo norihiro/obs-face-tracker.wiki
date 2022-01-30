@@ -31,7 +31,21 @@ Library
     `- plugins
       `- obs-face-tracker
         |- bin
-        `- data
+        |  `- obs-face-tracker.so
+        |- lib/
+        | |- libgfortran.5.dylib
+        | |- libquadmath.0.dylib
+        | |- libgcc_s.1.dylib
+        | |- libgomp.1.dylib
+        | `- libopenblas.0.dylib
+        `- data/
+          |- locale/
+          | `- en-US.ini
+          |- face-tracker.effect
+          |- LICENSE-dlib-models
+          |- LICENSE-dlib
+          |- LICENSE-obs-face-tracker
+          `- shape_predictor_5_face_landmarks.dat
 ```
 
 # Terminal installation from ZIP package for all user
